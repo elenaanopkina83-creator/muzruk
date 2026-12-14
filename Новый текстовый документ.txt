@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Музыкальный руководитель детского сада</title>
+<meta name="description" content="Сайт музыкального руководителя детского сада: обо мне, достижения, консультации, сценарии праздников, мастер-классы, фотогалерея, видео, контакты.">
+<style>
+:root{
+  --bg:#ffffff; --text:#2b2b2b; --card:#faf5fb;
+  --pudra:#f3d9e0; --lilac:#c9b3e6; --accent:#8e6fb3;
+  --border:#e8dcef;
+}
+[data-theme="dark"]{
+  --bg:#121012; --text:#f0eaf5; --card:#1c181e;
+  --pudra:#4a3a40; --lilac:#5b4a72; --accent:#c4a8e0;
+  --border:#2e2733;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:var(--bg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23c9b3e6' stroke-width='2' opacity='0.35'%3E%3Cpath d='M40 120 V50 L80 40 V110'/%3E%3Ccircle cx='35' cy='120' r='8'/%3E%3Ccircle cx='75' cy='110' r='8'/%3E%3Cpath d='M130 80 C120 60 150 50 150 70 C150 85 135 85 130 80'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:180px 180px;
+  color:var(--text);
+  transition:.3s;
+  line-height:1.6;
+}
+[data-theme="dark"] body{background-image:none;}
+header{
+  background:linear-gradient(135deg,var(--pudra),var(--lilac));
+  padding:18px 20px;
+  position:sticky;top:0;z-index:50;
+  box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:1.3rem;font-weight:700;color:#4a3a52}
+[data-theme="dark"] .logo{color:#f5eef9}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+nav button{
+  background:rgba(255,255,255,.6);border:none;padding:8px 14px;
+  border-radius:20px;cursor:pointer;font-size:.9rem;color:#4a3a52;transition:.2s;
+}
+nav button:hover,nav button.active{background:#fff;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+[data-theme="dark"] nav button{background:rgba(255,255,255,.14);color:#f0eaf5}
+[data-theme="dark"] nav button.active{background:var(--accent);color:#121012}
+.tools button{
+  background:#fff;border:none;padding:8px 12px;border-radius:20px;cursor:pointer;font-size:.85rem;
+}
+[data-theme="dark"] .tools button{background:#2e2733;color:#f0eaf5}
+main{max-width:1000px;margin:0 auto;padding:28px 18px}
+.page{display:none;animation:fade .3s}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h1{color:var(--accent);font-size:1.7rem;margin-bottom:16px}
+h2{color:var(--accent);font-size:1.25rem;margin:20px 0 10px}
+.card{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:16px;padding:20px;margin-bottom:18px;
+  box-shadow:0 2px 10px rgba(142,111,179,.06);
+}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.avatar{
+  width:140px;height:140px;border-radius:50%;object-fit:cover;
+  background:var(--pudra);border:4px solid var(--lilac);
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.grid img{width:100%;height:160px;object-fit:cover;border-radius:12px;cursor:pointer}
+video{width:100%;max-width:640px;border-radius:12px;margin-bottom:14px;display:block}
+a{color:var(--accent)}
+ul{margin-left:20px}
+input,textarea{
+  width:100%;padding:10px;margin:6px 0 14px;
+  border:1px solid var(--border);border-radius:8px;
+  background:var(--bg);color:var(--text);font-family:inherit;
+}
+button.btn{
+  background:var(--accent);color:#fff;border:none;
+  padding:10px 20px;border-radius:20px;cursor:pointer;font-size:.95rem;
+}
+button.btn:hover{opacity:.85}
+footer{
+  text-align:center;padding:24px;color:var(--accent);
+  font-size:.85rem;border-top:1px solid var(--border);margin-top:30px;
+}
+.note{font-size:1.6rem;opacity:.6;margin-right:6px}
+</style>
+</head>
+<body data-theme="light">
+
+<header>
+  <div class="top">
+    <div class="logo">🎵 Музыкальный руководитель</div>
+    <div class="tools">
+      <button onclick="toggleTheme()" id="themeBtn">🌙 Тёмная</button>
+	</div>
+  </div>
+  <nav id="nav">
+    <button data-page="home" class="active">Главная</button>
+    <button data-page="about">О себе</button>
+    <button data-page="method">Методическая копилка</button>
+    <button data-page="scenarios">Сценарии праздников</button>
+    <button data-page="master">Мастер-классы</button>
+    <button data-page="life">Живая жизнь</button>
+    <button data-page="contact">Обратная связь</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ГЛАВНАЯ -->
+<section class="page active" id="home">
+  <h1>Главная</h1>
+  <div class="card hero">
+    <img class="avatar" id="mainPhoto" src="" alt="Фото">
+    <div>
+      <h2 id="mainName" style="margin-top:0">ФИО музыкального руководителя</h2>
+      <p id="mainPost">Музыкальный руководитель детского сада</p>
+      <p id="mainAbout">Короткое приветствие. Расскажите о себе в двух-трёх предложениях.</p>
+    </div>
+  </div>
+</section>
+
+<!-- О СЕБЕ -->
+<section class="page" id="about">
+  <h1>О себе</h1>
+  <div class="card">
+    <h2>Мои достижения</h2>
+    <ul id="achList">
+      <li>Достижение 1</li>
+      <li>Достижение 2</li>
+    </ul>
+  </div>
+</section>
+
+<!-- МЕТОДИЧЕСКАЯ -->
+<section class="page" id="method">
+  <h1>Методическая копилка</h1>
+  <div class="card">
+    <h2>Консультации</h2>
+    <div id="consultList"><p>Пока пусто</p></div>
+  </div>
+</section>
+
+<!-- СЦЕНАРИИ -->
+<section class="page" id="scenarios">
+  <h1>Сценарии праздников</h1>
+  <div class="card">
+    <div id="scenList"><p>Пока пусто</p></div>
+  </div>
+</section>
+
+<!-- МАСТЕР-КЛАССЫ -->
+<section class="page" id="master">
+  <h1>Мастер-классы</h1>
+  <div class="card">
+    <div id="masterList"><p>Пока пусто</p></div>
+  </div>
+</section>
+
+<!-- ЖИВАЯ ЖИЗНЬ -->
+<section class="page" id="life">
+  <h1>Живая жизнь</h1>
+  <div class="card">
+    <h2>Фотогалерея</h2>
+    <div class="grid" id="gallery"><p>Пока пусто</p></div>
+  </div>
+  <div class="card">
+    <h2>Видео</h2>
+    <div id="videoList"><p>Пока пусто</p></div>
+  </div>
+</section>
+
+<!-- ОБРАТНАЯ СВЯЗЬ -->
+<section class="page" id="contact">
+  <h1>Обратная связь</h1>
+  <div class="card">
+    <h2>Контакты</h2>
+    <p>Телефон: <a id="phoneLink" href="#">+7 (___) ___-__-__</a></p>
+    <p>Детский сад: <span id="kindName">Название сада</span></p>
+  </div>
+  <div class="card">
+    <h2>Написать сообщение</h2>
+    <form onsubmit="sendForm(event)">
+      <label>Ваше имя</label><input required>
+      <label>Сообщение</label><textarea required rows="4"></textarea>
+      <button class="btn" type="submit">Отправить</button>
+    </form>
+    <p style="font-size:.8rem;margin-top:10px;color:var(--accent)">Форма показывает уведомление (демо). Для реальной отправки на почту нужен сервер.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>© Музыкальный руководитель детского сада</footer>
+
+<script>
+/* Тема */
+function toggleTheme(){
+  const b=document.body, t=b.dataset.theme==='light'?'dark':'light';
+  b.dataset.theme=t;
+  document.getElementById('themeBtn').textContent = t==='light'?'🌙 Тёмная':'☀️ Светлая';
+  localStorage.setItem('theme',t);
+}
+if(localStorage.getItem('theme')){document.body.dataset.theme=localStorage.getItem('theme');}
+
+/* Навигация */
+document.querySelectorAll('#nav button').forEach(btn=>{
+  btn.onclick=()=>{
+    document.querySelectorAll('#nav button').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(btn.dataset.page).classList.add('active');
+    window.scrollTo(0,0);
+  };
+});
+
+/* Форма */
+function sendForm(e){ e.preventDefault(); alert('Спасибо! Сообщение принято (демо).'); e.target.reset(); }
+</script>
+</body>
+</html>
