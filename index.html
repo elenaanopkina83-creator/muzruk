@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Музыкальный руководитель детского сада</title>
-<meta name="description" content="Сайт музыкального руководителя детского сада: обо мне, достижения, консультации, сценарии праздников, мастер-классы, фотогалерея, видео, контакты.">
+<title>Анопкина Елена Николаевна — музыкальный руководитель</title>
+<meta name="description" content="Сайт музыкального руководителя МБДОУ ДС №28 «Ладушки» Анопкиной Елены Николаевны: обо мне, достижения, консультации, сценарии праздников, мастер-классы, фотогалерея, видео, контакты.">
 <style>
 :root{
   --bg:#ffffff; --text:#2b2b2b; --card:#faf5fb;
@@ -34,7 +34,7 @@ header{
   box-shadow:0 3px 12px rgba(0,0,0,.08);
 }
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-.logo{font-size:1.3rem;font-weight:700;color:#4a3a52}
+.logo{font-size:1.25rem;font-weight:700;color:#4a3a52}
 [data-theme="dark"] .logo{color:#f5eef9}
 nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 nav button{
@@ -61,7 +61,7 @@ h2{color:var(--accent);font-size:1.25rem;margin:20px 0 10px}
 }
 .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .avatar{
-  width:140px;height:140px;border-radius:50%;object-fit:cover;
+  width:160px;height:160px;border-radius:50%;object-fit:cover;
   background:var(--pudra);border:4px solid var(--lilac);
 }
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
@@ -69,31 +69,25 @@ h2{color:var(--accent);font-size:1.25rem;margin:20px 0 10px}
 video{width:100%;max-width:640px;border-radius:12px;margin-bottom:14px;display:block}
 a{color:var(--accent)}
 ul{margin-left:20px}
-input,textarea{
-  width:100%;padding:10px;margin:6px 0 14px;
-  border:1px solid var(--border);border-radius:8px;
-  background:var(--bg);color:var(--text);font-family:inherit;
-}
-button.btn{
-  background:var(--accent);color:#fff;border:none;
-  padding:10px 20px;border-radius:20px;cursor:pointer;font-size:.95rem;
-}
-button.btn:hover{opacity:.85}
 footer{
   text-align:center;padding:24px;color:var(--accent);
   font-size:.85rem;border-top:1px solid var(--border);margin-top:30px;
 }
-.note{font-size:1.6rem;opacity:.6;margin-right:6px}
+.quote{
+  background:var(--pudra);border-radius:12px;padding:14px 18px;
+  font-style:italic;margin:14px 0;
+}
+[data-theme="dark"] .quote{background:var(--pudra);color:#f0eaf5;}
 </style>
 </head>
 <body data-theme="light">
 
 <header>
   <div class="top">
-    <div class="logo">🎵 Музыкальный руководитель</div>
+    <div class="logo">🎵 Анопкина Елена Николаевна</div>
     <div class="tools">
       <button onclick="toggleTheme()" id="themeBtn">🌙 Тёмная</button>
-	</div>
+    </div>
   </div>
   <nav id="nav">
     <button data-page="home" class="active">Главная</button>
@@ -114,9 +108,13 @@ footer{
   <div class="card hero">
     <img class="avatar" id="mainPhoto" src="" alt="Фото">
     <div>
-      <h2 id="mainName" style="margin-top:0">ФИО музыкального руководителя</h2>
-      <p id="mainPost">Музыкальный руководитель детского сада</p>
-      <p id="mainAbout">Короткое приветствие. Расскажите о себе в двух-трёх предложениях.</p>
+      <h2 style="margin-top:0">Анопкина Елена Николаевна</h2>
+      <p>Музыкальный руководитель МБДОУ ДС №28 «Ладушки», г. Старый Оскол</p>
+      <div class="quote">«Музыка — единственный всемирный язык, его не надо переводить, на нём душа говорит с душою». (Б. Авербах)</div>
+      <p>Рада приветствовать Вас на странице моего мини-сайта «Дети и музыка».</p>
+      <p>Размещённая здесь информация будет полезна и интересна музыкальным руководителям, педагогам дошкольных учреждений, родителям!</p>
+      <p>Мини-сайт создан с целью повышения профессиональной компетенции и обмена педагогическим опытом в профессиональном сообществе.</p>
+      <p>Смотрите, читайте и оставляйте комментарии!!!</p>
     </div>
   </div>
 </section>
@@ -125,11 +123,33 @@ footer{
 <section class="page" id="about">
   <h1>О себе</h1>
   <div class="card">
+    <h2>Общие сведения</h2>
+    <ul>
+      <li><b>Должность:</b> музыкальный руководитель</li>
+      <li><b>Дата рождения:</b> 26 марта 1983</li>
+      <li><b>Образование:</b> высшее, ЛГПУ имени Т. Шевченко</li>
+      <li><b>Специальность:</b> музыкальная педагогика и воспитание</li>
+      <li><b>Квалификация по диплому:</b> учитель музыки и пения</li>
+      <li><b>Педагогический стаж:</b> 13 лет</li>
+      <li><b>Стаж в данной должности:</b> 11 лет</li>
+      <li><b>Педагогический опыт:</b> совмещение должности музыкального руководителя с должностью педагога дополнительного образования (хореография)</li>
+      <li><b>Год последней аттестации:</b> 2021, присвоена ВЫСШАЯ квалификационная категория</li>
+    </ul>
+  </div>
+  <div class="card">
     <h2>Мои достижения</h2>
     <ul id="achList">
-      <li>Достижение 1</li>
-      <li>Достижение 2</li>
+      <li>Результативность участия воспитанников в творческих конкурсах на международном, федеральном, региональном и муниципальном уровнях</li>
+      <li>Достижение 2 (добавьте своё)</li>
     </ul>
+  </div>
+  <div class="card">
+    <h2>Книги, которые сформировали мой внутренний мир</h2>
+    <p>Каждый человек формирует свой внутренний мир в течение всей своей жизни. На каждом этапе моего жизненного пути актуальными, интересными и формирующими личность были различные книги. Но не только книги формировали и сейчас формируют мой внутренний мир. Познание, эмоции, чувства, принципы, идеалы, идеи, убеждения — всё это составляет и формирует мой внутренний мир. Люблю познавать окружающий мир! Ведь жить, чувствовать и любить — это прекрасно и интересно! М. Булгаков; Лев Толстой.</p>
+  </div>
+  <div class="card">
+    <h2>Мой взгляд на мир</h2>
+    <p><i>Все трудности можно преодолеть, если понимаешь, в чём смысл твоей деятельности. Главное в моей работе — понимать, ради чего ты каждый день идёшь к детям.</i></p>
   </div>
 </section>
 
@@ -138,7 +158,10 @@ footer{
   <h1>Методическая копилка</h1>
   <div class="card">
     <h2>Консультации</h2>
-    <div id="consultList"><p>Пока пусто</p></div>
+    <div id="consultList">
+      <div class="card"><strong>Консультация для родителей «Музыка с мамой»</strong><p>Краткое описание.</p></div>
+      <div class="card"><strong>Консультация «Развитие чувства ритма»</strong><p>Описание.</p></div>
+    </div>
   </div>
 </section>
 
@@ -146,7 +169,10 @@ footer{
 <section class="page" id="scenarios">
   <h1>Сценарии праздников</h1>
   <div class="card">
-    <div id="scenList"><p>Пока пусто</p></div>
+    <div id="scenList">
+      <div class="card"><strong>Осенний праздник</strong> — <a href="#">📥 Скачать</a></div>
+      <div class="card"><strong>Новый год</strong> — <a href="#">📥 Скачать</a></div>
+    </div>
   </div>
 </section>
 
@@ -154,7 +180,9 @@ footer{
 <section class="page" id="master">
   <h1>Мастер-классы</h1>
   <div class="card">
-    <div id="masterList"><p>Пока пусто</p></div>
+    <div id="masterList">
+      <div class="card"><strong>Мастер-класс «Музыкальные инструменты своими руками»</strong><p>Описание.</p></div>
+    </div>
   </div>
 </section>
 
@@ -163,11 +191,15 @@ footer{
   <h1>Живая жизнь</h1>
   <div class="card">
     <h2>Фотогалерея</h2>
-    <div class="grid" id="gallery"><p>Пока пусто</p></div>
+    <div class="grid" id="gallery">
+      <p>Добавьте фото</p>
+    </div>
   </div>
   <div class="card">
     <h2>Видео</h2>
-    <div id="videoList"><p>Пока пусто</p></div>
+    <div id="videoList">
+      <p>Добавьте видео</p>
+    </div>
   </div>
 </section>
 
@@ -176,26 +208,25 @@ footer{
   <h1>Обратная связь</h1>
   <div class="card">
     <h2>Контакты</h2>
-    <p>Телефон: <a id="phoneLink" href="#">+7 (___) ___-__-__</a></p>
-    <p>Детский сад: <span id="kindName">Название сада</span></p>
+    <p>Телефон: <a id="phoneLink" href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+    <p>Детский сад: <span>МБДОУ ДС №28 «Ладушки», г. Старый Оскол</span></p>
   </div>
   <div class="card">
     <h2>Написать сообщение</h2>
     <form onsubmit="sendForm(event)">
       <label>Ваше имя</label><input required>
       <label>Сообщение</label><textarea required rows="4"></textarea>
-      <button class="btn" type="submit">Отправить</button>
+      <button class="btn" type="submit" style="background:var(--accent);color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer">Отправить</button>
     </form>
-    <p style="font-size:.8rem;margin-top:10px;color:var(--accent)">Форма показывает уведомление (демо). Для реальной отправки на почту нужен сервер.</p>
+    <p style="font-size:.8rem;margin-top:10px;color:var(--accent)">Форма показывает уведомление (демо). Для реальной отправки на почту нужен сервер (Formspree).</p>
   </div>
 </section>
 
 </main>
 
-<footer>© Музыкальный руководитель детского сада</footer>
+<footer>© Анопкина Елена Николаевна — музыкальный руководитель</footer>
 
 <script>
-/* Тема */
 function toggleTheme(){
   const b=document.body, t=b.dataset.theme==='light'?'dark':'light';
   b.dataset.theme=t;
@@ -204,7 +235,6 @@ function toggleTheme(){
 }
 if(localStorage.getItem('theme')){document.body.dataset.theme=localStorage.getItem('theme');}
 
-/* Навигация */
 document.querySelectorAll('#nav button').forEach(btn=>{
   btn.onclick=()=>{
     document.querySelectorAll('#nav button').forEach(b=>b.classList.remove('active'));
@@ -215,7 +245,6 @@ document.querySelectorAll('#nav button').forEach(btn=>{
   };
 });
 
-/* Форма */
 function sendForm(e){ e.preventDefault(); alert('Спасибо! Сообщение принято (демо).'); e.target.reset(); }
 </script>
 </body>
