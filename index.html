@@ -271,6 +271,9 @@ document.querySelectorAll('#nav button').forEach(btn=>{
 });
 
 function sendForm(e){ e.preventDefault(); alert('Спасибо! Сообщение принято (демо).'); e.target.reset(); }
+  document.querySelectorAll('#gallery img').forEach(img=>{
+    img.onclick=()=>window.open(img.src,'_blank');
+  });
 </script>
 </body>
 </html>
