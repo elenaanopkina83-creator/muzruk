@@ -241,11 +241,13 @@ footer{
   </div>
   <div class="card">
     <h2>Написать сообщение</h2>
-    <form onsubmit="sendForm(event)">
-      <label>Ваше имя</label><input required>
-      <label>Сообщение</label><textarea required rows="4"></textarea>
-      <button class="btn" type="submit" style="background:var(--accent);color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer">Отправить</button>
-    </form>
+    <form action="https://formspree.io/f/xbgyywld" method="POST">
+        <label>Ваше имя</label>
+        <input type="text" name="name" required>
+        <label>Сообщение</label>
+        <textarea name="message" required rows="4"></textarea>
+        <button class="btn" type="submit" style="background:var(--accent);color:#fff;border:none;padding:10px 20px;border-radius:20px;cursor:pointer">Отправить</button>
+      </form>
     <p style="font-size:.8rem;margin-top:10px;color:var(--accent)"></p>
   </div>
 </section>
